@@ -17,6 +17,8 @@ It adds several js & css files that are neccessary for the fields to work.
 
 FieldArgs is a builder pattern style class to define a consistent syntax for all fields.  Each field has a constructor that accepts a FieldArgs object which contains all the information necessary to instantiate that field.
 
+Full FieldArgs  documentation [here](https://github.com/RomanSery/wicket-ui-fields/wiki/FieldArgs-options)
+
 **InitPanelFieldsEvent**
 
 Fields that are added to a WebPage do not initialize immediately.  Once you are done adding all of your fields, use Wicket events to broadcast InitPanelFieldsEvent to the page which will notify the fields to init themselves.
